@@ -1,4 +1,4 @@
-## Python scripts
+## [Python scripts](https://github.com/selvatica-36/Exploratory-data-analysis---Online-shopping-in-retail/tree/main/scripts)
 - [`db_utils.py`](https://github.com/selvatica-36/Exploratory-data-analysis---Online-shopping-in-retail/blob/main/scripts/db_utils.py): Contains utility class and methods to connect to AWS RDS and download the dataset locally. 
 - [`info_extractor.py`](https://github.com/selvatica-36/Exploratory-data-analysis---Online-shopping-in-retail/blob/main/scripts/info_extractor.py): Contains class with methods to extract dataframe information and slice the dataframe as needed.
 - [`transformer.py`](https://github.com/selvatica-36/Exploratory-data-analysis---Online-shopping-in-retail/blob/main/scripts/transformer.py): Contains class with methods to perform data cleaning and transformations on the dataframe.
