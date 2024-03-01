@@ -1,6 +1,6 @@
 ## Data extraction from AWS RDS
 
-- Execute the `db_utils.py` script directly. You will need your own credentials (AiCore credentials are not provided here). This script contains the class and methods to connect to a remote AWS RDS database using SQLAlchemy. The script contains a `if __name__ == '__main__':` section that will be executed when running the script:
+- Execute the `db_utils.py` script directly. You will need your own credentials (AiCore credentials are not provided here). This script contains the class and methods to connect to a remote AWS RDS database using SQLAlchemy. The script contains a `if __name__ == '__main__':` section that will be executed when running the script in the terminal (command line):
 ``` 
 python db_utils.py
 ```
