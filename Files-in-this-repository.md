@@ -11,6 +11,6 @@
 - `business_analysis_report.ipynb`: Notebook containing the final business analysis and visualisations, in response to various queries  of interest.
 
 ## Data files
-- `customer_activity.csv`: Raw dataset downloaded from RDS
+- `customer_activity.csv`: Raw dataset downloaded from RDS.
 - `ML_preprocessed_data.csv`: preprocessed dataset ready for ML algorithms. Processing has dealt with data types, missing data (imputing nulls/dropping rows) and overly correlated columns (by dropping column). Data has also been transformed to fit a normal distribution.
 - `cleaned_skewed_data.csv`: preprocessed dataset for data analysis and visualisation. Processing has dealt with data types and missing data (imputing nulls/dropping rows) only.
